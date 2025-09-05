@@ -18,8 +18,8 @@ Ao dar início aos meus estudos de Python, me deparei com diversas nuances em re
 
   Exemplo: `range(inicio(0), fim(51), step(5))` — que vai de 5 em 5, do 0 ao 50.
 
-- **Teste:** Durante esse curso de fundamentos em python, pude ver várias similaridades e divergencias com o C#, mas no geral pude aplicar bem a lógica de programação treinada no teste (que inclusive está no arquivo de mesmo nome). No fim, é isso por agora.
-
+- **Teste:**  Durante esse curso de fundamentos em Python, pude ver várias similaridades e divergências com o C#, mas, no geral, consegui aplicar bem a lógica de programação treinada no teste (que, inclusive, está no arquivo de mesmo nome).  
+No fim, é isso por agora.
 
 ## Importante:  
 
